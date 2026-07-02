@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Santiago Truisi | Portfolio Profesional</title>
+  
+  <!-- Google Fonts: Montserrat (H1, H2) & Open Sans (Cuerpo, Enlaces, Footer) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS para diseño ágil y responsive -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brandWhite: '#FFFFFF',
+            brandLightGray: '#F5F5F5',
+            brandDarkGray: '#333333',
+            brandBlue: '#2563EB',
+            brandBlueHover: '#1D4ED8',
+          },
+          fontFamily: {
+            montserrat: ['Montserrat', 'sans-serif'],
+            openSans: ['Open Sans', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Aplicación estricta de jerarquías tipográficas según la consigna */
+    h1, h2, h3 {
+      font-family: 'Montserrat', sans-serif;
+    }
+    body, p, a, button, span, footer {
+      font-family: 'Open Sans', sans-serif;
+    }
+    
+    /* Transiciones fluidas entre las vistas del portfolio */
+    .view-section {
+      transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+    }
+    .view-hidden {
+      display: none;
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    .view-active {
+      display: block;
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="bg-brandWhite text-brandDarkGray min-h-screen flex flex-col selection:bg-brandBlue selection:text-white">
+
+  <!-- CABECERA PRINCIPAL (Visible en todo el sitio) -->
+  <header class="border-b border-gray-100 sticky top-0 bg-white/95 backdrop-blur-md z-50 transition-all duration-300">
+    <div class="max-w-6xl mx-auto px-6 py-5 flex flex-col md:flex-row justify-between items-center gap-4">
+      <div class="text-center md:text-left">
+        <a href="#portfolio" class="inline-block">
+          <h1 class="text-2xl md:text-3xl font-extrabold tracking-tight text-brandDarkGray hover:text-brandBlue transition-colors duration-200">
+            Santiago Truisi
+          </h1>
+        </a>
+        <p class="text-xs md:text-sm text-gray-500 font-semibold tracking-wide uppercase mt-1">
+          Diseñador Gráfico &bull; Diseño Web &bull; Identidad Visual
+        </p>
+      </div>
+      
+      <!-- Menú de Navegación Simple -->
+      <nav class="flex items-center gap-6">
+        <a href="#portfolio" id="nav-portfolio" class="text-sm font-bold text-brandBlue border-b-2 border-brandBlue pb-1 transition-all duration-200">
+          Portfolio
+        </a>
+        <a href="#multimedia" id="nav-multimedia" class="text-sm font-semibold text-gray-500 hover:text-brandBlue pb-1 transition-all duration-200">
+          Multimedia
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL CON RUTAS POR HASH -->
+  <main class="flex-grow">
+    
+    <!-- ================= VISTA 1: PORTFOLIO (index.html) ================= -->
+    <section id="view-portfolio" class="view-section view-active max-w-6xl mx-auto px-6 py-12">
+      
+      <!-- Sección Sobre Mí, Formación, Intereses y Referentes -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mb-16">
+        
+        <!-- Columna Izquierda: Sobre Mí & Formación -->
+        <div class="space-y-12">
+          <!-- Sobre Mí -->
+          <article class="prose max-w-none">
+            <h2 class="text-2xl font-bold text-brandDarkGray border-l-4 border-brandBlue pl-4 mb-4">
+              Sobre mí
+            </h2>
+            <p class="text-gray-600 leading-relaxed text-justify">
+              Soy Santiago Truisi, diseñador gráfico egresado en el año 2002 y actualmente estudiante de la Licenciatura en Diseño en la Universidad Provincial de Córdoba.
+            </p>
+            <p class="text-gray-600 leading-relaxed text-justify mt-3">
+              A lo largo de mi trayectoria profesional he desarrollado proyectos de identidad visual, diseño editorial y diseño web, combinando creatividad, estrategia y comunicación visual para responder a las necesidades de empresas y emprendedores.
+            </p>
+            <p class="text-gray-600 leading-relaxed text-justify mt-3">
+              Actualmente continúo ampliando mi formación incorporando nuevas herramientas digitales y tecnologías aplicadas al diseño, con especial interés en el diseño web y la inteligencia artificial como apoyo a los procesos creativos.
+            </p>
+          </article>
+
+          <!-- Formación -->
+          <article class="prose max-w-none">
+            <h2 class="text-2xl font-bold text-brandDarkGray border-l-4 border-brandBlue pl-4 mb-4">
+              Formación
+            </h2>
+            <p class="text-gray-600 leading-relaxed text-justify">
+              Soy diseñador gráfico egresado en el año 2002 y actualmente curso la Licenciatura en Diseño en la Universidad Provincial de Córdoba.
+            </p>
+            <p class="text-gray-600 leading-relaxed text-justify mt-3">
+              Mi formación se complementa con capacitaciones permanentes en diseño web utilizando WordPress y Elementor, comunicación digital e inteligencia artificial aplicada al diseño.
+            </p>
+            <p class="text-gray-600 leading-relaxed text-justify mt-3">
+              Considero que la actualización constante es una parte fundamental del ejercicio profesional, ya que permite incorporar nuevas herramientas sin perder los principios del diseño y la comunicación visual.
+            </p>
+          </article>
+        </div>
+
+        <!-- Columna Derecha: Intereses & Referentes -->
+        <div class="space-y-12">
+          <!-- Intereses -->
+          <article class="prose max-w-none">
+            <h2 class="text-2xl font-bold text-brandDarkGray border-l-4 border-brandBlue pl-4 mb-4">
+              Intereses
+            </h2>
+            <p class="text-gray-600 leading-relaxed text-justify">
+              Me interesa desarrollar proyectos que integren identidad visual, diseño editorial y diseño web.
+            </p>
+            <p class="text-gray-600 leading-relaxed text-justify mt-3">
+              Disfruto especialmente crear sistemas gráficos coherentes, marcas sólidas y experiencias digitales claras y funcionales. También me interesa investigar cómo las nuevas tecnologías pueden contribuir a mejorar los procesos de diseño y comunicación.
+            </p>
+          </article>
+
+          <!-- Referentes -->
+          <article class="prose max-w-none">
+            <h2 class="text-2xl font-bold text-brandDarkGray border-l-4 border-brandBlue pl-4 mb-4">
+              Referentes
+            </h2>
+            <p class="text-gray-600 leading-relaxed text-justify">
+              Algunos profesionales que han influido en mi formación son <span class="font-semibold text-brandDarkGray">Paul Rand</span>, <span class="font-semibold text-brandDarkGray">Josef Müller-Brockmann</span> y <span class="font-semibold text-brandDarkGray">Bruno Munari</span>.
+            </p>
+            <p class="text-gray-600 leading-relaxed text-justify mt-3">
+              De ellos valoro la importancia de la simplicidad, la organización visual, el uso consciente de la tipografía y la capacidad del diseño para comunicar ideas de forma clara y efectiva.
+            </p>
+          </article>
+        </div>
+
+      </div>
+
+      <!-- SECCIÓN PROYECTOS DESTACADOS -->
+      <section class="border-t border-gray-100 pt-16 mb-16">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl font-bold text-brandDarkGray tracking-tight inline-block relative pb-3">
+            Proyectos destacados
+            <span class="absolute bottom-0 left-1/2 -translate-x-1/2 w-12 h-1 bg-brandBlue rounded-full"></span>
+          </h2>
+          <p class="text-gray-500 mt-3 text-sm">Una selección de mis trabajos profesionales y experimentaciones visuales.</p>
+        </div>
+
+        <!-- Cuadrícula de Tarjetas (2 columnas en computadoras, 1 en móviles) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+          
+          <!-- Tarjeta 1: TECNO Fundaciones Identidad -->
+          <article class="bg-brandLightGray rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 flex flex-col group border border-gray-100">
+            <div class="relative overflow-hidden aspect-[16/10] bg-white flex items-center justify-center">
+              <img 
+                src="TECNO-FUNDACIONES-LOGO-HORIZONTAL.png" 
+                alt="Logo TECNO Fundaciones" 
+                class="w-full h-full object-contain p-10 group-hover:scale-105 transition-transform duration-500 ease-out"
+                onerror="this.onerror=null; this.src='https://placehold.co/800x500/FFFFFF/333333?text=TECNO+Fundaciones';"
+              >
+            </div>
+            <div class="p-6 md:p-8 flex flex-col flex-grow">
+              <span class="text-xs font-bold text-brandBlue uppercase tracking-widest mb-2">Identidad Visual</span>
+              <h3 class="text-xl font-bold text-brandDarkGray mb-3">TECNO Fundaciones</h3>
+              <p class="text-gray-600 text-sm leading-relaxed mb-6 flex-grow">
+                Diseño de identidad visual corporativa desarrollado para una empresa del sector de ingeniería y fundaciones especiales. El proyecto incluyó la creación del logotipo, definición de la paleta cromática y construcción de un sistema gráfico aplicable a diferentes soportes de comunicación.
+              </p>
+              <div class="border-t border-gray-200/60 pt-4 mt-auto">
+                <p class="text-xs text-gray-500 italic">
+                  Crédito: Diseño creado por Santiago Truisi.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tarjeta 2: Sitio Web Corporativo -->
+          <article class="bg-brandLightGray rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 flex flex-col group border border-gray-100">
+            <div class="relative overflow-hidden aspect-[16/10] bg-zinc-200 flex items-center justify-center">
+              <img 
+                src="Web5.jpg" 
+                alt="Mockup del sitio web corporativo de TECNO Fundaciones" 
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
+                onerror="this.onerror=null; this.src='https://placehold.co/800x500/E4E4E7/333333?text=Sitio+Web+Corporativo';"
+              >
+            </div>
+            <div class="p-6 md:p-8 flex flex-col flex-grow">
+              <span class="text-xs font-bold text-brandBlue uppercase tracking-widest mb-2">Diseño Web</span>
+              <h3 class="text-xl font-bold text-brandDarkGray mb-3">Sitio Web Corporativo</h3>
+              <p class="text-gray-600 text-sm leading-relaxed mb-6 flex-grow">
+                Diseño y desarrollo del sitio web institucional para TECNO Fundaciones utilizando WordPress. El proyecto priorizó la organización de la información, una navegación clara y una identidad visual coherente con la marca.
+              </p>
+              <div class="border-t border-gray-200/60 pt-4 mt-auto">
+                <p class="text-xs text-gray-500 italic">
+                  Crédito: Diseño creado por Santiago Truisi.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tarjeta 3: Redes Sociales -->
+          <article class="bg-brandLightGray rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 flex flex-col group border border-gray-100">
+            <div class="relative overflow-hidden aspect-[16/10] bg-zinc-200 flex items-center justify-center">
+              <img 
+                src="Insta-05.jpg" 
+                alt="Mockup de publicaciones de Instagram para TECNO Fundaciones" 
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
+                onerror="this.onerror=null; this.src='https://placehold.co/800x500/E4E4E7/333333?text=Redes+Sociales';"
+              >
+            </div>
+            <div class="p-6 md:p-8 flex flex-col flex-grow">
+              <span class="text-xs font-bold text-brandBlue uppercase tracking-widest mb-2">Comunicación Digital</span>
+              <h3 class="text-xl font-bold text-brandDarkGray mb-3">Redes Sociales</h3>
+              <p class="text-gray-600 text-sm leading-relaxed mb-6 flex-grow">
+                Diseño de piezas gráficas para redes sociales respetando la identidad visual de la marca y adaptando los contenidos a diferentes formatos digitales.
+              </p>
+              <div class="border-t border-gray-200/60 pt-4 mt-auto">
+                <p class="text-xs text-gray-500 italic">
+                  Crédito: Diseño creado por Santiago Truisi.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tarjeta 4: Gráfica Ambiental -->
+          <article class="bg-brandLightGray rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 flex flex-col group border border-gray-100">
+            <div class="relative overflow-hidden aspect-[16/10] bg-zinc-200 flex items-center justify-center">
+              <img 
+                src="Gemini_Generated_Image_rw1jf6rw1jf6rw1j.png" 
+                alt="Aplicación de marca en oficinas de TECNO Fundaciones" 
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
+                onerror="this.onerror=null; this.src='https://placehold.co/800x500/E4E4E7/333333?text=Gr%C3%A1fica+Ambiental';"
+              >
+            </div>
+            <div class="p-6 md:p-8 flex flex-col flex-grow">
+              <span class="text-xs font-bold text-brandBlue uppercase tracking-widest mb-2">Aplicación de Marca</span>
+              <h3 class="text-xl font-bold text-brandDarkGray mb-3">Gráfica Ambiental</h3>
+              <p class="text-gray-600 text-sm leading-relaxed mb-6 flex-grow">
+                Aplicación de la identidad visual sobre espacios físicos mediante el diseño de gráfica ambiental, reforzando el reconocimiento de marca dentro del entorno corporativo.
+              </p>
+              <div class="border-t border-gray-200/60 pt-4 mt-auto">
+                <p class="text-xs text-gray-500 italic">
+                  Crédito: Diseño creado por Santiago Truisi.
+                </p>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- SECCIÓN CONTACTO & ACCIÓN MULTIMEDIA -->
+      <section class="border-t border-gray-100 pt-16 pb-8">
+        <div class="bg-brandLightGray rounded-2xl p-8 md:p-12 flex flex-col md:flex-row justify-between items-center gap-8">
+          <div class="text-center md:text-left space-y-3">
+            <h2 class="text-2xl font-bold text-brandDarkGray">
+              Contacto
+            </h2>
+            <div class="space-y-2">
+              <p class="text-gray-600 flex items-center justify-center md:justify-start gap-2">
+                <span class="font-bold text-brandDarkGray">Sitio Web:</span>
+                <a href="https://agtintalimon.com/" target="_blank" rel="noopener" class="text-brandBlue hover:underline transition-all duration-200">
+                  https://agtintalimon.com/
+                </a>
+              </p>
+              <p class="text-gray-600 flex items-center justify-center md:justify-start gap-2">
+                <span class="font-bold text-brandDarkGray">Instagram:</span>
+                <a href="https://instagram.com/agencia_tinta_limon" target="_blank" rel="noopener" class="text-brandBlue hover:underline transition-all duration-200">
+                  @agencia_tinta_limon
+                </a>
+              </p>
+            </div>
+          </div>
+          
+          <!-- Botón de Enlace a la sección Multimedia -->
+          <div class="flex flex-col items-center">
+            <a href="#multimedia" class="inline-flex items-center justify-center bg-brandBlue text-white font-bold py-4 px-8 rounded-full shadow-lg hover:bg-brandBlueHover hover:-translate-y-0.5 transition-all duration-300 ease-out focus:ring-4 focus:ring-blue-300">
+              Ver contenido multimedia
+              <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </section>
+
+    <!-- ================= VISTA 2: MULTIMEDIA (multimedia.html) ================= -->
+    <section id="view-multimedia" class="view-section view-hidden max-w-4xl mx-auto px-6 py-12">
+      
+      <!-- Encabezado Multimedia -->
+      <div class="text-center mb-10">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-brandDarkGray tracking-tight inline-block relative pb-3">
+          Contenido Multimedia
+          <span class="absolute bottom-0 left-1/2 -translate-x-1/2 w-16 h-1 bg-brandBlue rounded-full"></span>
+        </h2>
+      </div>
+
+      <!-- Contenedor del Iframe Responsive (Proporción de Aspecto 16:9) -->
+      <div class="shadow-xl rounded-2xl overflow-hidden border border-gray-100 bg-black mb-12">
+        <div class="relative w-full pb-[56.25%] h-0">
+          <iframe 
+            class="absolute top-0 left-0 w-full h-full" 
+            src="https://www.youtube.com/embed/DPuaiKu0f60" 
+            title="Santiago Truisi - Contenido Multimedia Inspirador" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+
+      <!-- Reflexión sobre el contenido -->
+      <article class="bg-brandLightGray rounded-2xl p-8 md:p-10 mb-10 border border-gray-100">
+        <h3 class="text-xl font-bold text-brandDarkGray mb-4">
+          ¿Por qué elegí este contenido?
+        </h3>
+        <p class="text-gray-600 leading-relaxed text-justify">
+          Elegí este video porque presenta una reflexión sobre el diseño, la creatividad y el proceso de creación. Considero que complementa mi formación académica y aporta una mirada inspiradora sobre el trabajo del diseñador y su capacidad para comunicar ideas mediante recursos visuales.
+        </p>
+        <div class="border-t border-gray-200/60 pt-4 mt-6">
+          <p class="text-xs text-gray-500 italic">
+            Video perteneciente a su autor original y compartido mediante YouTube respetando las condiciones de uso de la plataforma.
+          </p>
+        </div>
+      </article>
+
+      <!-- Botón para regresar al portfolio -->
+      <div class="flex justify-center">
+        <a href="#portfolio" class="inline-flex items-center justify-center border-2 border-brandBlue text-brandBlue hover:bg-brandBlue hover:text-white font-bold py-4 px-8 rounded-full transition-all duration-300 ease-out focus:ring-4 focus:ring-blue-100">
+          <svg class="w-5 h-5 mr-2 transform rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+          </svg>
+          Volver al Portfolio
+        </a>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- PIE DE PÁGINA (Visible en todo el sitio) -->
+  <footer class="bg-brandLightGray border-t border-gray-100 mt-12 py-12">
+    <div class="max-w-6xl mx-auto px-6 text-center space-y-6">
+      
+      <div class="space-y-2">
+        <p class="text-lg font-bold text-brandDarkGray">
+          Santiago Truisi
+        </p>
+        <p class="text-xs text-gray-500 max-w-2xl mx-auto leading-relaxed">
+          Este sitio fue desarrollado con fines académicos como parte de un trabajo práctico de la Licenciatura en Diseño de la Universidad Provincial de Córdoba.
+        </p>
+        <p class="text-xs text-gray-500 max-w-2xl mx-auto leading-relaxed">
+          Todos los proyectos e imágenes presentados corresponden a trabajos realizados por Santiago Truisi, salvo que se indique lo contrario.
+        </p>
+      </div>
+
+      <!-- Licencia Creative Commons -->
+      <div class="pt-4 border-t border-gray-200/60 max-w-md mx-auto">
+        <p class="text-[11px] text-gray-500 leading-normal">
+          Licencia:<br>
+          <span class="font-semibold text-gray-600">Creative Commons Atribución – Compartir Igual 4.0 Internacional (CC BY-SA 4.0)</span>
+        </p>
+        <p class="text-xs text-gray-400 mt-3 font-semibold">
+          © 2026 Santiago Truisi &bull; Licencia CC BY-SA 4.0
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- SCRIPT DE NAVEGACIÓN CLIENT-SIDE (ROUTING INTERNO POR HASH) -->
+  <script>
+    // Referencias a los contenedores principales de las vistas
+    const viewPortfolio = document.getElementById('view-portfolio');
+    const viewMultimedia = document.getElementById('view-multimedia');
+
+    // Referencias a los botones del menú de cabecera para actualizar el estado activo
+    const navPortfolio = document.getElementById('nav-portfolio');
+    const navMultimedia = document.getElementById('nav-multimedia');
+
+    // Función principal de ruteo
+    function routePage() {
+      const hash = window.location.hash || '#portfolio';
+
+      if (hash === '#multimedia') {
+        // Mostrar multimedia
+        viewPortfolio.classList.remove('view-active');
+        viewPortfolio.classList.add('view-hidden');
+        
+        viewMultimedia.classList.remove('view-hidden');
+        viewMultimedia.classList.add('view-active');
+
+        // Actualizar estados visuales de los links
+        navPortfolio.classList.remove('text-brandBlue', 'border-b-2', 'border-brandBlue');
+        navPortfolio.classList.add('text-gray-500', 'hover:text-brandBlue');
+        
+        navMultimedia.classList.remove('text-gray-500', 'hover:text-brandBlue');
+        navMultimedia.classList.add('text-brandBlue', 'border-b-2', 'border-brandBlue');
+        
+        // Desplazarse al inicio
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } else {
+        // Mostrar portfolio principal
+        viewMultimedia.classList.remove('view-active');
+        viewMultimedia.classList.add('view-hidden');
+        
+        viewPortfolio.classList.remove('view-hidden');
+        viewPortfolio.classList.add('view-active');
+
+        // Actualizar estados visuales de los links
+        navMultimedia.classList.remove('text-brandBlue', 'border-b-2', 'border-brandBlue');
+        navMultimedia.classList.add('text-gray-500', 'hover:text-brandBlue');
+        
+        navPortfolio.classList.remove('text-gray-500', 'hover:text-brandBlue');
+        navPortfolio.classList.add('text-brandBlue', 'border-b-2', 'border-brandBlue');
+
+        // Desplazarse al inicio
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    // Escuchar cambios de hash para navegar sin recargar la página
+    window.addEventListener('hashchange', routePage);
+
+    // Inicializar la ruta al cargar la página por primera vez
+    window.addEventListener('load', routePage);
+  </script>
+</body>
+</html>
